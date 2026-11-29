@@ -1,1 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #111116;
+  color: #ffffff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+  text-align: center;
+  padding: 18px 20px 10px;
+  z-index: 5;
+}
+
+.etiqueta {
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #ff4081;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: clamp(30px, 4vw, 55px);
+  margin: 0;
+  letter-spacing: -2px;
+}
+
+h2 {
+  font-size: clamp(16px, 2vw, 23px);
+  color: #c9ff35;
+  margin: 5px 0;
+  font-weight: 400;
+}
+
+.encabezado p {
+  font-size: 13px;
+  color: #aaaaaa;
+  margin: 8px 0 5px;
+}
+
+/* BARRA DE NAVEGACIÓN */
+
+#barraNav {
+  width: 100%;
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  z-index: 10;
+}
+
+#barraNav button {
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 10px 16px;
+  border-radius: 30px;
+  background: #25252e;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+#barraNav button:hover {
+  background: #ff4081;
+  border-color: #ff4081;
+  transform: translateY(-2px);
+}
+
+#barraNav button.activo {
+  background: #c9ff35;
+  color: #111116;
+  border-color: #c9ff35;
+}
+
+/* ZONA VISUAL */
+
+#zonaVisual {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+#canvasContainer {
+  width: 100%;
+  height: 100%;
+}
+
+canvas {
+  display: block;
+}
+
+/* INDICADOR DE PROYECTO */
+
+.indicador {
+  position: absolute;
+  bottom: 25px;
+  left: 35px;
+  z-index: 5;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  pointer-events: none;
+}
+
+#numeroProyecto {
+  color: #c9ff35;
+  font-size: 28px;
+}
+
+.separador {
+  color: #777;
+  padding: 0 5px;
+}
+
+#totalProyectos {
+  color: #999;
+}
+
+/* INSTRUCCIÓN */
+
+.instruccion {
+  position: absolute;
+  bottom: 30px;
+  right: 35px;
+  color: #aaa;
+  font-size: 10px;
+  letter-spacing: 2px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* PIE */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 25px;
+  color: #777;
+  font-size: 11px;
+  letter-spacing: 1px;
+  background: #111116;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .encabezado {
+    padding: 12px 10px 5px;
+  }
+
+  #barraNav {
+    gap: 6px;
+    padding: 8px;
+  }
+
+  #barraNav button {
+    font-size: 11px;
+    padding: 8px 12px;
+  }
+
+  .indicador {
+    bottom: 15px;
+    left: 15px;
+  }
+
+  .instruccion {
+    right: 15px;
+    bottom: 20px;
+    font-size: 8px;
+  }
+
+  footer {
+    padding: 8px 12px;
+  }
+}
 
