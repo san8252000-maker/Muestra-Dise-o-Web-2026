@@ -52,7 +52,12 @@ let paginas = [
     captura: "capturas/proyecto7.jpg",
     link: ""
   },
-  {
+   {
+      nombre:"GGTEX",
+      captura:"ggtex.jpg",
+      link:"https://studio.code.org/us/es/projects/weblab2/23f007fa-da8b-4063-8039-3e629ba0ed70"
+   },
+   {
     nombre: "Mejores procesadores y GPUS para AI",
     captura: "carlos.jpg",
     link: "https://studio.code.org/us/es/projects/weblab2/817cc4f2-acca-4316-8332-20218ebe21e1"
