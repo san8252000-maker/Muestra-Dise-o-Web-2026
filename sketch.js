@@ -48,7 +48,7 @@ let paginas = [
     link: ""
   },
   {
-    nombre: "Proyecto Constanza",
+    nombre: "Proyecto Consuelo",
     captura: "capturas/proyecto7.jpg",
     link: ""
   },
