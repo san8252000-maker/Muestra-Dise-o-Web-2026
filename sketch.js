@@ -53,9 +53,9 @@ let paginas = [
     link: ""
   },
   {
-    nombre: "ProyectoCarlos",
-    captura: "capturas/proyecto7.jpg",
-    link: ""
+    nombre: "Mejores procesadores y GPUS para AI",
+    captura: "carlos.jpg",
+    link: "https://studio.code.org/us/es/projects/weblab2/817cc4f2-acca-4316-8332-20218ebe21e1"
   }
 
 ];
