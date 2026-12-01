@@ -341,8 +341,8 @@ function dibujarImagen() {
 
   image(
     imagenActual,
-    width / 4,
-    height / 4,
+    width / 2,
+    height / 2,
     w,
     h
   );
@@ -384,8 +384,8 @@ function dibujarMensaje() {
 
   text(
     paginas[indice].nombre,
-    width / 2,
-    height / 2 - 30
+    width / 4,
+    height / 4 - 30
   );
 
   fill(180);
