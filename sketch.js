@@ -341,8 +341,8 @@ function dibujarImagen() {
 
   image(
     imagenActual,
-    width / 2,
-    height / 2,
+    width / 4,
+    height / 4,
     w,
     h
   );
