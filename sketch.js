@@ -32,7 +32,7 @@ let paginas = [
 
   {
     nombre: "Jardines",
-    captura: "Captura de Pantalla 2026-11-29 a la(s) 15.24.26.png",
+    captura: "Captura de Pantalla 2026-11-30 a la(s) 21.45.58.png",
     link: "https://silvia-caeiro.github.io/jardines.github.io/"
   },
 
