@@ -44,8 +44,8 @@ let paginas = [
 
   {
     nombre: "Proyecto Adriana",
-    captura: "capturas/proyecto7.jpg",
-    link: ""
+    captura: "Captura de Pantalla 2026-11-30 a la(s) 21.45.58.png",
+    link: "https://studio.code.org/projects/weblab2/62a6a342-e40f-4d88-892e-f6fe5a454602"
   },
   {
     nombre: "Materia SUR",
