@@ -20,8 +20,8 @@ let paginas = [
 
   {
     nombre: "Joyería Richard",
-    captura: "capturas/proyecto3.jpg",
-    link: "https://Giuliodoroanamaria-dot.github.io/JOYERIA-Y-RELOJERIA-RICHARD/"
+    captura: "Relojeria.png",
+    link: "https://studio.code.org/projects/weblab2/443ff0e1-2696-436e-a5e6-ee7ab21315e6"
   },
 
   {
