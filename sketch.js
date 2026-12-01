@@ -49,7 +49,7 @@ let paginas = [
   },
   {
     nombre: "Materia SUR",
-    captura: "Captura de Pantalla 2026-11-30 a la(s) 20.59.01.jpg",
+    captura: "Captura de Pantalla 2026-11-30 a la(s) 20.59.01.png",
     link: "https://oyarvideconsuelo-a11y.github.io/materiasur/index.html"
   },
   {
