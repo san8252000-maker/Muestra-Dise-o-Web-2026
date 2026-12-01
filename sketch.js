@@ -326,7 +326,7 @@ function dibujarImagen() {
 
   let maxW = width - margen * 2;
 
-  let maxH = height - margen * 2;
+  let maxH = height - margen ;
 
   let escala = min(
     maxW / imagenActual.width,
@@ -384,8 +384,8 @@ function dibujarMensaje() {
 
   text(
     paginas[indice].nombre,
-    width / 4,
-    height / 4 - 30
+    width /2,
+    height / 2 - 30
   );
 
   fill(180);
