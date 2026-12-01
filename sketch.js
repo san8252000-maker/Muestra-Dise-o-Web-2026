@@ -48,9 +48,9 @@ let paginas = [
     link: ""
   },
   {
-    nombre: "Proyecto Consuelo",
-    captura: "capturas/proyecto7.jpg",
-    link: ""
+    nombre: "Materia SUR",
+    captura: "Captura de Pantalla 2026-11-30 a la(s) 20.59.01.jpg",
+    link: "https://oyarvideconsuelo-a11y.github.io/materiasur/index.html"
   },
   {
       nombre:"GGTEX",
