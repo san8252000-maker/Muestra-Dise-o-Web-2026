@@ -44,7 +44,7 @@ let paginas = [
 
   {
     nombre: "Enlazadas con arte",
-    captura: "Captura de Pantalla 2026-11-30 a la(s) 21.45.58.png",
+    captura: "2026-12-01 09_25_05-Pagina Adriana - Web Lab - CodeAI.png",
     link: "https://studio.code.org/projects/weblab2/62a6a342-e40f-4d88-892e-f6fe5a454602"
   },
   {
